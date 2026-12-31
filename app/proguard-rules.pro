@@ -1,0 +1,3 @@
+-keep class com.almuraqib.app.data.** { *; }
+-keep class com.google.gson.** { *; }
+-dontwarn com.google.gson.**

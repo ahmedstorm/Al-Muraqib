@@ -1,0 +1,104 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">المراقب</string>
+    <string name="app_subtitle">حارس محلي 100% لرصد المحتوى الجنسي والإباحي بالعربية والمصرية والإنجليزية — دون إنترنت أو سجل بحث</string>
+    <string name="accessibility_service_label">خدمة المراقب</string>
+    <string name="accessibility_service_description">تفحص النصوص الظاهرة وحقول البحث محلياً على جهازك فقط لرصد الكلمات الجنسية والإباحية وتقديم وقفة تأمل هادئة. لا يتم إرسال أو تسجيل أي بيانات.</string>
+    <string name="device_admin_label">قفل المراقب الاختياري</string>
+    <string name="device_admin_explanation">يُستخدم فقط عند اختيارك زر القفل أثناء وقفة التأمل القوية. يمكنك إلغاء الصلاحية في أي وقت.</string>
+
+    <string name="notif_channel_guard_name">حالة الحماية</string>
+    <string name="notif_channel_guard_desc">إشعار هادئ يوضح أن تطبيق المراقب يعمل محلياً.</string>
+    <string name="notif_channel_watchdog_name">مراقب الصلاحيات</string>
+    <string name="notif_channel_watchdog_desc">ينبّهك فوراً إذا تم إيقاف صلاحية الوصول أو العرض فوق التطبيقات.</string>
+    <string name="guard_notif_title">المراقب نشط الآن</string>
+    <string name="guard_notif_body">حماية محلية على جهازك فقط دون صلاحية إنترنت.</string>
+    <string name="sampling_notif_title">فحص الشاشة الاختياري يعمل</string>
+    <string name="sampling_notif_body">تتم المعالجة في الذاكرة فقط وتُمسح الإطارات فوراً.</string>
+
+    <string name="watchdog_alert_title">تم إيقاف إحدى صلاحيات المراقب</string>
+    <string name="watchdog_missing_both">تم إيقاف خدمتي الوصول والعرض فوق التطبيقات. اضغط لإعادة التفعيل.</string>
+    <string name="watchdog_missing_accessibility">خدمة إمكانية الوصول متوقفة. اضغط لإعادة التفعيل.</string>
+    <string name="watchdog_missing_overlay">صلاحية العرض فوق التطبيقات متوقفة. اضغط لإعادة التفعيل.</string>
+
+    <string name="status_active">الحماية نشطة ومفعّلة (محلياً فقط)</string>
+    <string name="status_setup_needed">مطلوب إكمال تفعيل الصلاحيات</string>
+    <string name="state_enabled">مفعّل</string>
+    <string name="state_disabled">غير مفعّل</string>
+    <string name="state_optional">اختياري</string>
+    <string name="audit_summary">سجل التدقيق #%1$d • بصمة %2$s</string>
+    <string name="audit_detail">عدد الأحداث: %1$d • آخر حدث: %2$s • البصمة: %3$s</string>
+    <string name="hours_short">%1$d س</string>
+
+    <string name="label_accessibility">خدمة إمكانية الوصول</string>
+    <string name="label_overlay">العرض فوق التطبيقات</string>
+    <string name="label_device_admin">قفل مدير الجهاز (اختياري)</string>
+    <string name="label_screen_sampling">فحص الشاشة الاختياري (MediaProjection)</string>
+    <string name="desc_screen_sampling">مغلق افتراضياً. يعالج عينات منخفضة الدقة في الذاكرة فقط ويمسحها فوراً.</string>
+    <string name="label_early_exits">مرات الخروج المبكر</string>
+    <string name="label_stability">الثبات الحالي</string>
+
+    <string name="action_enable">تفعيل</string>
+    <string name="action_back">رجوع</string>
+    <string name="action_preview_overlay">معاينة شاشة التوقف</string>
+    <string name="action_settings">الإعدادات</string>
+    <string name="action_metrics">الإحصاءات</string>
+    <string name="action_save">حفظ الإعدادات</string>
+    <string name="action_set_pin">تعيين الرمز السري</string>
+    <string name="action_clear_pin">حذف الرمز السري</string>
+    <string name="action_reset">تصفير الإحصاءات</string>
+    <string name="action_cancel">إلغاء</string>
+    <string name="action_unlock">فتح</string>
+    <string name="action_return_home">العودة للرئيسية</string>
+    <string name="action_lock_now">العودة وقفل الشاشة</string>
+    <string name="action_wait_seconds">انتظر (%1$d ث)…</string>
+    <string name="action_continue_consciously">المتابعة بوعي</string>
+
+    <string name="tier_gentle">وقفة هادئة</string>
+    <string name="tier_reflection">لحظة تأمل</string>
+    <string name="tier_lock_nudge">تذكير قوي</string>
+
+    <string name="sampling_started">تم تفعيل فحص الشاشة الاختياري.</string>
+    <string name="sampling_stopped">تم إيقاف فحص الشاشة الاختياري.</string>
+    <string name="overlay_required_first">يرجى تفعيل صلاحية العرض فوق التطبيقات أولاً.</string>
+    <string name="auth_title">فتح إعدادات المراقب</string>
+    <string name="auth_subtitle">تحقق من هويتك لتعديل إعدادات الحماية</string>
+    <string name="pin_dialog_title">أدخل الرمز السري</string>
+    <string name="pin_hint">4 أرقام على الأقل</string>
+    <string name="pin_incorrect">الرمز السري غير صحيح.</string>
+    <string name="pin_saved">تم حفظ الرمز السري محلياً.</string>
+    <string name="pin_cleared">تم حذف الرمز السري.</string>
+    <string name="pin_min_length">أدخل 4 أرقام على الأقل.</string>
+    <string name="settings_saved">تم حفظ الإعدادات بنجاح.</string>
+
+    <string name="settings_title">إعدادات المراقب</string>
+    <string name="label_protection_toggle">تفعيل الحماية المحلية</string>
+    <string name="label_cooldown">فترة التهدئة بين التنبيهات (بالثواني)</string>
+    <string name="label_sensitivity">حساسية الكشف</string>
+    <string name="label_anchor_line">جملة التذكير الشخصية</string>
+    <string name="label_audio_enabled">تشغيل نغمة / تلاوة هادئة عند التوقف</string>
+    <string name="label_respect_mute">احترام وضع الصامت والاهتزاز</string>
+    <string name="label_biometric_lock">قفل الإعدادات بالبصمة</string>
+    <string name="label_new_pin">رمز سري اختياري للإعدادات (4 أرقام فأكثر)</string>
+
+    <string name="metrics_title">مؤشرات الثبات المحلية</string>
+    <string name="metrics_subtitle">أرقام فقط بدون لوم أو إحراج. لا يتم حفظ أي كلمات بحث.</string>
+    <string name="label_reflected_dismiss">المتابعة بعد التأمل</string>
+    <string name="label_total_pauses">إجمالي الوقفات</string>
+    <string name="label_best_stability">أطول فترة ثبات</string>
+    <string name="label_time_patterns">أوقات التوقف خلال اليوم</string>
+    <string name="metrics_no_patterns_yet">لم تُسجَّل وقفات بعد.</string>
+    <string name="reset_metrics_title">تصفير الإحصاءات المحلية؟</string>
+    <string name="reset_metrics_desc">سيتم مسح العدادات المحلية فقط دون إيقاف الحماية.</string>
+
+    <string name="action_open_logs">سجل التشخيص (اللوجز)</string>
+    <string name="logs_title">سجل التشخيص (اللوجز)</string>
+    <string name="action_copy_logs">نسخ كل اللوجز</string>
+    <string name="action_refresh">تحديث</string>
+    <string name="action_clear_logs">مسح</string>
+    <string name="logs_copied">تم نسخ كل اللوجز بنجاح.</string>
+    <string name="logs_cleared">تم مسح سجل التشخيص.</string>
+    <string name="status_reconnect_needed">الخدمة مفعّلة لكن غير متصلة — أوقفها وشغّلها مرة أخرى</string>
+    <string name="state_connected">مفعّل ومتصل ✓</string>
+    <string name="state_needs_restart">مفعّل لكن غير متصل (أعد التفعيل)</string>
+</resources>
